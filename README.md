@@ -10,6 +10,12 @@ Requires **macOS 13 or later** on Apple silicon or Intel. Unzip the download, mo
 
 The app is ad hoc signed and hasn’t been notarized by Apple, so macOS may show a security warning on first launch. [Release notes](https://github.com/sittipas/speedbar/releases/tag/v1.0.0) · [Apple’s guidance](https://support.apple.com/en-us/102445)
 
+## Panel preview
+
+<img src="Assets/SpeedBar-panel.png" alt="SpeedBar in dark mode showing its speed gauge, test results, and expanded Network Information section" width="344">
+
+*Example readings and network details.*
+
 ## Features
 
 - Left-click the menu bar icon to open the panel. Right-click or Control-click for the shortcut and quit menu.
