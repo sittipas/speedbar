@@ -4,6 +4,12 @@
 
 SpeedBar is a native macOS menu bar app for on-demand internet speed tests and quick network diagnostics. It combines a compact dark panel with an animated gauge for download, upload, and ping.
 
+[![Download SpeedBar for macOS](https://img.shields.io/badge/Download-SpeedBar%20for%20macOS-73F2C4?style=for-the-badge&logo=apple&logoColor=black)](https://github.com/sittipas/speedbar/releases/download/v1.0.0/SpeedBar-1.0.0-macOS-universal.zip)
+
+Requires **macOS 13 or later** on Apple silicon or Intel. Unzip the download, move **SpeedBar.app** to **Applications**, and open it.
+
+The app is ad hoc signed and hasn’t been notarized by Apple, so macOS may show a security warning on first launch. [Release notes](https://github.com/sittipas/speedbar/releases/tag/v1.0.0) · [Apple’s guidance](https://support.apple.com/en-us/102445)
+
 ## Features
 
 - Left-click the menu bar icon to open the panel. Right-click or Control-click for the shortcut and quit menu.
@@ -12,7 +18,7 @@ SpeedBar is a native macOS menu bar app for on-demand internet speed tests and q
 - Network details refresh on connection changes, independently of speed tests.
 - See the macOS product version and build number at the bottom of the panel.
 
-## Build and run
+## Build from source
 
 Requires **macOS 13 or later** and **Xcode 15 or later** (or the matching Command Line Tools). SpeedBar has no third-party package dependencies.
 
